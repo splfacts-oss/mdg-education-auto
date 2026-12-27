@@ -1,0 +1,39 @@
+project:
+  name: "Mala Devi Gurukul"
+  channel_handle: "@maladevigurukul"
+  language: "hi-en"
+  timezone: "Asia/Kolkata"
+
+content:
+  shorts_per_day: 2
+  target_duration_seconds: 45
+  min_duration_seconds: 30
+  max_duration_seconds: 60
+  resolution: "1080x1920"
+  subjects:
+    - maths
+    - science
+    - physics
+    - chemistry
+    - biology
+    - geography
+    - history
+    - gs
+    - gk
+  mix:
+    trending: 1
+    evergreen: 1
+
+publishing:
+  privacy_status: "unlisted"
+  require_human_review: true
+
+research:
+  trend_lookback_days: 7
+  competitor_video_limit: 10
+  require_source_urls: true
+
+storage:
+  output_dir: "output"
+  delete_large_files_after_verified_upload: true
+  keep_workflow_artifacts: false
